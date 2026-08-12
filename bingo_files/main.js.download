@@ -1,0 +1,158 @@
+    const songs = [
+      "<a href='https://www.youtube.com/watch?v=Yq2jJLswL8I'>She's Kerosene - The Interrupters</a>",
+      "<a href='https://www.youtube.com/watch?v=W4jHoEPqSQc'>Up In Flames - Years & Years</a>",
+      "<a href='https://www.youtube.com/watch?v=46v1uozwsr0'>USER 139 - CHAR</a>",
+      "<a href='https://www.youtube.com/watch?v=0Q3NSVWLXS4'>Icarus - Grant Knoche</a>",
+      "<a href='https://www.youtube.com/watch?v=M9RDzoz0ACc'>Dragged Me Back to Hell - Empara Mi</a>",
+      "<a href='https://www.youtube.com/watch?v=RV69v2DI_LA'>2 Body Problem - Xenia</a>",
+      "<a href='https://www.youtube.com/watch?v=k9tgLnI0fFc'>Not The Future - Bad Lip Reading</a>",
+      "<a href='https://www.youtube.com/watch?v=bn8gP5N8hqM'>Cry For Me - The Weeknd</a>",
+      "<a href='https://www.youtube.com/watch?v=k1YprKMkFpA'>Pray You Feel Alone - Lil Nas X</a>",
+      "<a href='https://www.youtube.com/watch?v=CMWLX0KXwF4'>No One Dies From Love - Tove Lo</a>",
+      "<a href='https://www.youtube.com/watch?v=uv5d58mwIE0'>Siren Song - MARUV</a>",
+      "<a href='https://youtu.be/vrcsE6xWODA?si=-tk7a7sM3t7qPvts'>Interlude: Set me free - Agust D</a>",
+      "<a href='https://www.youtube.com/watch?v=zpmfvq6x_ac'>And Just Like That - Abel Korzeniowski</a>",
+      "<a href='https://www.youtube.com/watch?v=k4zh8RwhjZ0'>The Beast - Jóhann Jóhannsson</a>",
+      "<a href='https://www.youtube.com/watch?v=5oOw8OyJnuQ'>Desert Flower - Martin Todsharow</a>",
+      "<a href='https://www.youtube.com/watch?v=nU1XBt54DLM'>Malandragem - Cássia Eller</a>",
+      "<a href='https://www.youtube.com/watch?v=Qlw5pEtF8jU'>1br/1ba - Vienna Teng</a>",
+      "<a href='https://www.youtube.com/watch?v=KNYrBMN7IM4'>Habits - Maria Mena feat. Mads Langer</a>",
+      "<a href='https://www.youtube.com/watch?v=NxquuedkKaM'>Cello - Udo Lindenberg feat. Clueso</a>",
+      "<a href='https://www.youtube.com/watch?v=cVikZ8Oe_XA'>Rock Me Amadeus - Falco</a>",
+      "<a href='https://www.youtube.com/watch?v=uyLsj0xKCuA'>20 Years - The Civil Wars</a>",
+      "<a href='https://www.youtube.com/watch?v=ttO1uaOb2-o'>Reverse - SomeKinda Wonderful</a>",
+      "<a href='https://www.youtube.com/watch?v=TOu0kPPH4m0'>The mother we share - CHVRCHES</a>",
+      "<a href='https://www.youtube.com/watch?v=kSk4FzX2yfo'>Neon Noir - VV</a>",
+      "<a href='https://youtu.be/Sb8FRAOkd28?si=XzRlrvBQzA08REBF'>Oasis - Tarja</a>",
+      "<a href='https://www.youtube.com/watch?v=LpNVf8sczqU'>Lumière - Lorien Testard</a>",
+      "<a href='https://youtu.be/WAyk-NnFFcw?si=_3ahz1sfcVdyrNtw'>Se eu fosse um dia o seu olhar - Diego Piçarra</a>",
+      "<a href='https://www.youtube.com/watch?v=nUlvtdWayCo'>With Her I Die - Poisonblack</a>",
+      "<a href='https://www.youtube.com/watch?v=70VlAyEUXYM'>Wanderer's Lullaby - Adriana Figueroa</a>",
+      "<a href='https://www.youtube.com/watch?v=3V0BbTwaKX4'>Your Protector - Fleet Foxes</a>",
+      "<a href='https://www.youtube.com/watch?v=4K6cvc27_CE'>Wish You Were Here - Pink Floyd</a>",
+      "<a href='https://www.youtube.com/watch?v=NA-gxdcmg5o'>Synthesize Her - TWRP</a>",
+      "<a href='https://www.youtube.com/watch?v=Cyx2CWBVfDE'>Bloom - The Paper Kites</a>",
+      "<a href='https://www.youtube.com/watch?v=cz0Qb5ws98k'>L.E.S. Artistes - Santigold</a>",
+      "<a href='https://www.youtube.com/watch?v=wtQBQDaE4Pg'>Eleanor Rigby - Cody Fry</a>",
+      "<a href='https://www.youtube.com/watch?v=g5kA7o5-lLY'>Forever Young - Audra Mae</a>",
+      "<a href='https://www.youtube.com/watch?v=vGbuUFRdYqU'>Black Swan - BTS</a>",
+      "<a href='https://www.youtube.com/watch?v=kSDm7jcsZlM'>Wild Eyed Boy From Freecloud - David Bowie</a>",
+      "<a href='https://www.youtube.com/watch?v=4KeII31qyck'>Charlotte Sometimes - The Cure</a>",
+      "<a href='https://www.youtube.com/watch?v=gtiqp3M1TLU'>Raindrops - Boo Seungkwan</a>",
+      "<a href='https://www.youtube.com/watch?v=3PxX5Fxliao'>Candy - Seventeen</a>",
+      "<a href='https://www.youtube.com/watch?v=GCsQZSB1gZg'>Adiemus - Karl Jenkins</a>",
+      "<a href='https://www.youtube.com/watch?v=t7oH8GBosLg'>Le goût des mangues - Klô Pelgag</a>",
+      "<a href='https://www.youtube.com/watch?v=Qq4j1LtCdww'>Poison - Alice Cooper</a>",
+      "<a href='https://www.youtube.com/watch?v=lMivK7j9vLI'>Fake Plastic Trees - Kelly Clarkson</a>",
+      "<a href='https://www.youtube.com/watch?v=pqnMkUcTmys'>Í Tokuni - Eivor</a>",
+      "<a href='https://www.youtube.com/watch?v=8gyLR4NfMiI'>Look at Me Now - Chris Brown feat. Lil Wayne & Busta Rhymes</a>",
+      "<a href='https://www.youtube.com/watch?v=JvtQAMxcwn0'>Schuhe - NESS</a>",
+      "<a href='https://www.youtube.com/watch?v=XRD3vrSLPaw'>Northwest Passage - UNLEASH THE ARCHERS</a>",
+      "<a href='https://www.youtube.com/watch?v=0cmOTkSxPhA'>The First Punch - Pierce The Veil</a>",
+      "<a href='https://youtu.be/HsGQdcNfSZI?si=Yfd1wRAOywNej0cf'>Telephone Line - ELO</a>",
+      "<a href='https://www.youtube.com/watch?v=ytHMBYLwgVU'>There Will Never Be Another You - Chet Baker</a>",
+      "<a href='https://www.youtube.com/watch?v=h3u3clov9mE'>I Get Along Without You Very Well - Frank Sinatra</a>",
+      "<a href='https://www.youtube.com/watch?v=DvoH5OD2bso'>The Nearness of You - Nat King Cole</a>",
+      "<a href='https://www.youtube.com/watch?v=P-xHNDpw9AE'>It Had to Be You - Billie Holiday</a>",
+      "<a href='https://www.youtube.com/watch?v=5mOVgCte-gU'>Misty - Ella Fitzgerald</a>",
+      "<a href='https://www.youtube.com/watch?v=h-LetUqnRHc'>Stardust - Allison Young feat. Joshua Lee Turner</a>",
+      "<a href='https://www.youtube.com/watch?v=ern9pZQaKv4'>Almost Like Being in Love - Brigadoon</a>",
+      "<a href='https://www.youtube.com/watch?v=0BfUDyvdTSE'>Audrey Hepburn - Moon River</a>",
+      "<a href='https://www.youtube.com/watch?v=3T6Yl5iBwhM'>For Once In My Life - Tony Bennett</a>",
+      "<a href='https://www.youtube.com/watch?v=ycek5L1pUrE'>Christmas Time Is Here - Vince Guaraldi Trio</a>",
+      "<a href='https://www.youtube.com/watch?v=pKvW38ffmS4'>Coastal Brake - Tycho</a>",
+      "<a href='https://www.youtube.com/watch?v=W92r_I8JMKA'>Tous les cris - Les S.O.S., Marie Denise Pelletier</a>",
+      "<a href='https://www.youtube.com/watch?v=TqIAndOnd74'>My Sea - IU</a>",
+      "<a href='https://www.youtube.com/watch?v=sJwCwbk3YVw'>Getsunova - พระเอกจำลอง</a>",
+      "<a href='https://www.youtube.com/watch?v=ImKY6TZEyrI'>Fade Into You - Mazzy Star</a>",
+      "<a href='https://www.youtube.com/watch?v=ALd-Pocq7Hk'>Stray Kids - 끝나지 않을 이야기</a>",
+      "<a href='https://www.youtube.com/watch?v=m_90Ol8dZ-w'>white superstructure - Robert Lippok</a>",
+      "<a href='https://www.youtube.com/watch?v=NPbrzsRdYko'>Chasing That Feeling - Tomorrow X Together</a>",
+      "<a href='https://www.youtube.com/watch?v=E3A_IpV1rpo'>Red Thread - ONEUS</a>",
+      "<a href='https://www.youtube.com/watch?v=JWKaccs2IAM'>Cyberpunk - ATEEZ</a>",
+      "<a href='https://www.youtube.com/watch?v=AGCL3icu9dk'>Me and My Husband - Mitski</a>",
+      "<a href='https://www.youtube.com/watch?v=qH7nWoRXSKo'>Get Famous - The Mountain Goats</a>",
+      "<a href='https://youtu.be/c9ZiUXtcaBw?si=d13DzNYUTRDTninj'>Ghost - Stray kids</a>",
+      "<a href='https://youtu.be/ktvTqknDobU?si=QZpe__R9dIMerlzA'>Radioactive - Imagine Dragons</a>",
+      "<a href='https://www.youtube.com/watch?v=Wg92RrNhB8s'>One Last Time - Ariana Grande</a>",
+      "<a href='https://www.youtube.com/watch?v=Yj4H_-VOceM'>Nobody's Soldier - Hozier</a>",
+      "<a href='https://www.youtube.com/watch?v=5MCB96wenhM'>Walk You Home - Karmina</a>",
+      "<a href='https://www.youtube.com/watch?v=s6bkambDZz8'>The Ghost Who Is Still Alive - Beth Crowley</a>",
+      "<a href='https://www.youtube.com/watch?v=ZFzrAtcQqiQ'>Am I Asleep - Greywind</a>",
+      "<a href='https://www.youtube.com/watch?v=KdKu_J5ebMg'>Sanctuary - Paradise Fears</a>",
+      "<a href='https://www.youtube.com/watch?v=YiVkAvm-BVE'>Atlas Falls - Shinedown</a>",
+      "<a href='https://www.youtube.com/watch?v=GzKlcX2BR6M'>Final Girl - CHVRCHES</a>",
+      "<a href='https://www.youtube.com/watch?v=BdCSdBrovp0'>Love Remains - Red Wanting Blue</a>",
+      "<a href='https://www.youtube.com/watch?v=RYKTNw0Z2JU'>All Is Said and Done - Vertical Horizon</a>",
+      "<a href='https://youtu.be/GF85tR20bkU'>Tell Me I'm A Wreck - Every Avenue</a>",
+      "<a href='https://youtu.be/6qTghUgMOeY'>Impossible - Two Steps From Hell</a>",
+      "<a href='https://www.youtube.com/watch?v=Z_n8StUOoak'>호랑이 (Tiger) - Hoshi</a>",
+      "<a href='https://www.youtube.com/watch?v=myFI2WKQdzA'>Left Outside Alone - Epoch</a>",
+      "<a href='https://www.youtube.com/watch?v=RPjL909DiVI'>NYC A-Train Sax Battle - Zach Mayer and Sapphire Adizes</a>",
+      "<a href='https://www.youtube.com/watch?v=gSqQ_g8R9aM'>what am i doing with my life - far</a>",
+      "<a href='https://www.youtube.com/watch?v=C9dFKRZ8EbU'>We Both Reached For the Gun - Chicago</a>",
+      "<a href='https://www.youtube.com/watch?v=8mGBaXPlri8'>All The Things She Said - t.A.T.u</a>",
+      "<a href='https://www.youtube.com/watch?v=Yv_rKBrToZA'>Ruin - The Amazing Devil</a>",
+      "<a href='https://www.youtube.com/watch?v=kDkbJTCFOxY'>Parachute - Ingrid Michaelson</a>",
+      "<a href='https://youtu.be/SCsGGDR0k10'>No Pressure - Sour</a>",
+      "<a href='https://youtu.be/ZKS0Vo6frCk'>The Way You Miss Me - All Time Low</a>",
+      "<a href='https://youtu.be/ANwP1Bxg7Kk'>Voices in the Sky - Brymir</a>",
+      "<a href='https://youtu.be/5Wh4rtJl5OY'>Peeling Back the Veil - Noble Beast</a>",
+      "<a href='https://www.youtube.com/watch?v=p8FDl_tMs4Y'>A Pearl - Mitski</a>",
+      "<a href='https://youtu.be/mje7DWeqFIs'>Why Didn't You Stop Me? - Mitski</a>",
+      "<a href='https://youtu.be/Bfurc6KcMwk'>Liquid Smooth - Mitski</a>",
+      "<a href='https://youtu.be/SHz01yrdoUQ'>ALICE - PEGGY</a>",
+      "<a href='https://youtu.be/4nRKE6alYU4'>Two Birds - Regina Spektor</a>",
+      "<a href='https://youtu.be/7YNnvVPgpAE'>This Is Love - Air Traffic Controller</a>",
+      "<a href='https://youtu.be/tNxUxm3-658'>Is It Over Now? - Taylor Swift</a>",
+      "<a href='https://youtu.be/cjVQ36NhbMk'>How To Save A Life - The Fray</a>",
+      "<a href='https://youtu.be/WJ9-xN6dCW4'>I Know The End - Phoebe Bridgers</a>",
+      "<a href='https://youtu.be/5hzB9qQENGA'>Break My Heart - Hey Violet</a>",
+      "<a href='https://www.youtube.com/watch?v=Irw04nbXwxk'>Almost (Sweet Music) - Hozier</a>",
+      "<a href='https://www.youtube.com/watch?v=aezstCBHOPQ'>Too Sweet - Hozier</a>",
+      "<a href='https://www.youtube.com/watch?v=Rw-FNivsqr0'>Flaws - Bastille</a>",
+      "<a href='https://www.youtube.com/watch?v=bqsiJPK-94Q'>Dream - Bishop Briggs</a>",
+      "<a href='https://www.youtube.com/watch?v=QT0ULfK8IDM&t=2s'>Turning Out - AJR</a>",
+      "<a href='https://www.youtube.com/watch?v=IOX30CHr4JY'>Doom Days - Bastille</a>",
+      "<a href='https://youtu.be/E0kiwgC_N-g'>Marianas Trench - This Means War</a>",
+      "<a href='https://youtu.be/BfpcdwIjHiU'>Pale Waves - Came in Close</a>",
+      "<a href='https://youtu.be/Dmir3snL47Q'>Marianas Trench - I'm Not Getting Better</a>",
+      "<a href='https://youtu.be/ecaZXj9Bepc'>Tommy Lefroy - Shoot</a>",
+    ];
+
+    let shuffledSongs = [];
+
+    function randomizeSongs() {
+      const bingoCard = document.getElementById("bingo-card");
+      bingoCard.innerHTML = "";
+      shuffledSongs = shuffleArray(songs);
+
+for (let i = 0; i < 25; i++) {
+        const cell = document.createElement("div");
+        cell.classList.add("cell");
+        cell.innerHTML = shuffledSongs[i];
+
+        cell.addEventListener("click", function() {
+          this.classList.toggle("selected");
+          checkBingo();
+        });
+
+        bingoCard.appendChild(cell);
+      }
+    }
+
+
+    function resetGame() {
+      const selectedCells = document.querySelectorAll(".selected");
+      selectedCells.forEach(cell => cell.classList.remove("selected"));
+    }
+
+    function shuffleArray(array) {
+      for (let i = array.length - 1; i > 0; i--) {
+        const j = Math.floor(Math.random() * (i + 1));
+        [array[i], array[j]] = [array[j], array[i]];
+      }
+      return array;
+    }
+
+    randomizeSongs();
